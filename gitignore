@@ -1,0 +1,12 @@
+# Raw data (large file — see data/README.md for how to obtain it)
+data/redditSubmissions.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
